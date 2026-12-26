@@ -452,3 +452,6 @@ The error plugin works seamlessly with other sphere components:
   - `reason`: Custom reason string (optional)
   - `message`: Human-readable error message
 
+## License
+
+**protoc-gen-sphere-errors** is released under the MIT license. [See LICENSE](LICENSE) for details.
